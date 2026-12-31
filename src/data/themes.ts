@@ -274,10 +274,3 @@ export function buildCssVars(
 export function themeScreenshot(theme: ThemeDefinition, ui: UiMode): string {
   return `/images/theme-${theme.slug}-${ui}.webp`;
 }
-
-export function heroScreenshot(theme: ThemeDefinition, ui: UiMode): string {
-  if (theme.id === "ultraviolet" && ui === "glass") {
-    return "/images/desktop-home.webp";
-  }
-  return themeScreenshot(theme, ui);
-}

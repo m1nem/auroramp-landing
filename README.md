@@ -25,7 +25,7 @@ pnpm start
 ## Architecture
 
 - `src/i18n/en.ts`, `src/i18n/pl.ts` — typed EN/PL dictionaries with compile-time key parity.
-- `src/data/themes.ts` — the six AuroraMP palettes and Liquid Glass / Audio Terminal token builder, mirroring `Tokens::from_palette` in the Rust app.
+- `src/data/themes.ts` — the six AuroraMP palettes and Liquid Glass / Audio Terminal token builder, mirroring `Tokens::from_palette` in the Rust app. The site defaults to **Green Phosphor + Liquid Glass**.
 - `src/data/content.ts` — release assets, repository links, Android screenshots, feature ordering.
 - `src/components/providers/` — appearance state (theme, interface, locale, `localStorage`, `<html lang>`) and reduced-motion motion provider.
 - `src/components/` — modular sections: navbar, hero, theme matrix, lyrics spotlight, Android showcase, features bento, marketplace, install/downloads, footer.

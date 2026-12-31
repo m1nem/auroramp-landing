@@ -18,7 +18,7 @@ import {
   LATEST_RELEASE_URL,
   VERSION,
 } from "@/data/content";
-import { heroScreenshot } from "@/data/themes";
+import { themeScreenshot } from "@/data/themes";
 
 export function Hero() {
   const { t, themeId, ui, theme } = useAppearance();
@@ -31,9 +31,7 @@ export function Hero() {
   const imageY = useTransform(scrollYProgress, [0, 1], [0, 72]);
   const imageScaleValue = useTransform(scrollYProgress, [0, 1], [1, 0.955]);
 
-  const screenshot = heroScreenshot(theme, ui);
-  const isDefaultHero = themeId === "ultraviolet" && ui === "glass";
-  const aspectRatio = isDefaultHero ? "1288 / 904" : "1440 / 771";
+  const screenshot = themeScreenshot(theme, ui);
   const themeCopy = t.matrix.themes[theme.id];
   const uiLabel = ui === "glass" ? t.nav.glass : t.nav.terminal;
 
@@ -174,7 +172,7 @@ export function Hero() {
             </div>
             <div
               className="relative overflow-hidden rounded-[calc(var(--radius-sm)-2px)] border border-[var(--border)] bg-[var(--bg-deep)]"
-              style={{ aspectRatio }}
+              style={{ aspectRatio: "1440 / 771" }}
             >
               <AnimatePresence mode="wait" initial={false}>
                 <m.div

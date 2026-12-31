@@ -57,7 +57,7 @@ function isLocale(value: string | null): value is Locale {
 
 export function AppearanceProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>("en");
-  const [themeId, setThemeIdState] = useState<ThemeId>("ultraviolet");
+  const [themeId, setThemeIdState] = useState<ThemeId>("greenPhosphor");
   const [ui, setUiState] = useState<UiMode>("glass");
   const [hydrated, setHydrated] = useState(false);
   const [langPulse, setLangPulse] = useState(0);
